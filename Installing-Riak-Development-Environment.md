@@ -1,9 +1,5 @@
 Welcome to the riak wiki!
 
-## Enable sshd server
-
-https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/
-
 ## Install Riak
 
 https://packagecloud.io/basho/riak/install
